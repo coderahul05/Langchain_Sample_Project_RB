@@ -86,6 +86,7 @@ logger.info("Initializing the LLM (OpenAI GPT)...")
 llm = ChatOpenAI(
     model="gpt-4.1-mini",
     temperature=0.7,
+    max_tokens=8000,
     verbose=True,
 )
 
