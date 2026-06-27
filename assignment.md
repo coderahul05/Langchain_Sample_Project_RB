@@ -442,7 +442,7 @@ Your repo must contain:
 
 ---
 
-### 23. Rahul Bhatia — Legal Clause Simplifier Agent
+### 23. Rahul Bhatia Test — Legal Clause Simplifier Agent
 
 **Use Case:** A user pastes a contract clause or section. The agent explains it in plain English and then flags any risky or unfavourable terms.
 
